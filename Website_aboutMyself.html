@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Website About Me</title>
+  <link rel="stylesheet" href="main_css.css">
+  <script src="main.js" defer></script>
+</head>
+<body>
+  <canvas id="particles"></canvas>
+
+  <div class="page">
+    
+    <nav class="tabs">
+      <button class="active tab" data-target="aboutMyself">About Me</button>
+      <button class="tab" data-target="projects">Projects</button>
+      <button class="tab" data-target="certificates">Certificates</button>
+    </nav>
+
+    <div class="contentLayout">
+
+      <aside class="sideboxOne">
+        <h2>Contact Information:</h2>
+        <p>Email: alayna.islam007@gmail.com</p>
+        <p>LinkedIn: <a href="https://www.linkedin.com/in/alayna-islam-955206386/" target="_blank">Alayna Islam</a></p>
+      </aside>
+
+      <aside class="sideboxTwo">
+        <h2>Language Proficiencies:</h2>
+        <ul>
+          <li>
+            <span>Python</span>
+            <div class="bar" style="--level: 100%;"></div>
+          </li>
+          <li>
+            <span>Java</span>
+            <div class="bar" style="--level: 100%;"></div>
+          </li>
+          <li>
+            <span>C</span>
+            <div class="bar" style="--level: 70%;"></div>
+          </li>
+          <li>
+            <span>C#</span>
+            <div class="bar" style="--level: 50%;"></div>
+          </li>
+          <li>
+            <span>JavaScript</span>
+            <div class="bar" style="--level: 80%;"></div>
+          </li>
+          <li>
+            <span>HTML/CSS</span>
+            <div class="bar" style="--level: 90%;"></div>
+          </li>
+        </ul>
+      </aside>
+
+      <main class="main content">
+
+        <section id="aboutMyself" class="active box">
+          <h1>About Myself</h1>
+          <p>Hello! My name is Alayna Abira Islam. I am currently a passionate Computer Science student with 5 years of coding experience 
+            and a big fascination with Machine Learning and Data Analysis.</p>
+
+          <p>I've been drawn to computer science since childhood, building websites and/games directly through code I typed out gave me a feeling of accomplishment I had never felt before, and I've been hooked ever since. Today, I'm pursuing a bachelor's degree with a double major in Computer Science and Applied Statistics, in addition to a minor in Business. Outside the classroom, I teach myself what my courses do not cover, including building and training neural networks, tree ensembles, and SQL-based data processing. My goal is to develop cutting-edge technology, ideally in the pharmaceutical industry, where data and machine learning can make a real difference in human health.</p>
+        </section>
+
+        <section id="projects" class="hidden box">
+          <h1>Projects</h1>
+            <p>Coming soon...</p>
+<!--          <p>Here are some of my recent projects:</p>
+          <ul>
+            <li>Project 1: Description of project 1.</li>
+            <li>Project 2: Description of project 2.</li>
+            <li>Project 3: Description of project 3.</li>
+          </ul> -->
+        </section>
+
+        <section id="certificates" class="hidden box">
+          <h1>Certificates</h1>
+          <p>Here are some of my recent certificates:</p>
+
+          <button type="button" class="collapsible">Advanced Learning Algorithms | Coursera | Stanford Online (2026)</button>
+          <div class="contentInside">
+            <div class="certificate-text">
+              <h5>Link to the certificate: <a href="https://coursera.org/share/20f91a5969dfa1e4d378f24c79278e8d" target="_blank">Advanced Learning Algorithms</a></h5>
+              <ul>
+                <li>Building and Training Neural Networks using TensorFlow for Multiclass Classification</li>
+                <li>Building and Utilizing Decision Trees using Tree Ensembles like Random Forests and Boosted Trees</li>
+                <li>Learning and Applying best practices in Machine Learning Development for model generalization</li>
+              </ul>
+            </div>
+            <div>
+              <img src="certificate_AdvancedLearningAlgorithm.jpeg" alt="Advanced Learning Algorithms Certificate" class="certificate-image">
+            </div>
+          </div>
+
+          <button type="button" class="collapsible">Supervised Machine Learning: Regression and Classification | Coursera | Stanford Online (2026)</button>
+          <div class="contentInside">
+            <div class="certificate-text">
+              <h5>Link to the certificate: <a href="https://coursera.org/share/60855cda93229753be1dfeec56d83348" target="_blank">Supervised Machine Learning</a></h5>
+              <ul>
+                <li>Building Machine Learning Models through Libraries like Scikit-learn and NumPy</li>
+                <li>Training and Evaluating Regression and Classification Models</li>
+                <li>Using both Linear and Logistic Regression</li>
+              </ul>
+            </div>
+            <div>
+              <img src="certificate_SupervisedMLRegression.jpeg" alt="Supervised Machine Learning Certificate" class="certificate-image">
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+</body>
+</html>
